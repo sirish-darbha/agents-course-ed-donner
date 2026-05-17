@@ -1,0 +1,55 @@
+Sirish Darbha
+4485 Sally Dr., San Jose, CA 95124
+Phone: 562-881-5205
+E-Mail: Sirish.darbha@gmail.com
+
+EXPERIENCE
+
+A Storage Efficient Cloud Backup Appliance
+• One of the first 2 engineers to pioneer and prototype Netapp's hybrid-cloud solution of moving data across data-centers and public-clouds. Developed an innovative object-storage based file system at the core of the product.
+• Developed a user-space file system – Cloud Optimized Data Layout, to be deployed on Amazon EC2 instances and to use S3 as storage target. File system needed to be functionally analogous to Netapp's data-center file system, in the process solved challenging problems such as snapshots, data de-duplication, data consistency, get/put and cost optimization.
+• Designed and developed a FUSE based client, to mount the object-based filesystem from AWS.
+• Architected the code so as to seamlessly deploy the file system over any object storage.
+• Innovated the test strategy by deploying an OpenStack object storage in-house so as to rapidly test file system changes without incurring the cost of public clouds.
+• Resulted in bringing the advantages of traditional block-based file-systems atop non-reliable object storage.
+• Enabled a solution that allows enterprises to move data seamlessly between their on-premises data-centers and public clouds, while maintaining functional parity with Netapp's traditional files-system and optimizing for cloud economics.
+• Along with design and development, provided leadership by being instrumental in hiring, ramping-up and growing the team to 12 engineers. Communicated, demonstrated and engaged the upper-management executives throughout the lifecycle of the project.
+
+Asynchronous Disaster Recovery and Backup Technology
+• Part of the team that built Netapp's flagship data protection product that asynchronously moves data incrementally to any number of secondary nodes efficiently. Worked on the development of Netapp OS kernel.
+• Developed the replication engine that reads the file system and moves the data efficiently. Also, developed the middleware kernel module that orchestrates file system operations that ensures that data is always available on a secondary site in case of disasters.
+• This involved development of efficient data read/write algorithms and the development of a caching mechanism for the middleware.
+
+Data Protection Technology For All-Flash Array
+• One of the module leaders in developing a new replication system to move data efficiently from Netapp's new purpose built all flash file system platform, FlashRay, to a traditional hard disk based platform running Netapp's premier storage operating system, Ontap. Worked on the development of the kernel for both the platforms.
+• Specifically, developed the middleware spanning both the platforms that orchestrated the replication of data. Challenges involved understanding an entirely new file system architecture meant for flash media, making design choices to reconcile platform differences and design minimalistic to accelerate delivery. Also defined high-level product workflows so as to keep consistent the user-interaction customers were used to.
+• This was a key high revenue project to enable the success of Netapp's new platform. Collaborated extensively with cross-functional teams and created a working product with relatively minimalistic code enhancements in a short period.
+
+A REST Based Cross-Platform Data Management Service
+• Envisioned and created a quick and dirty prototype of a new way of providing Netapp data replication services across platforms through REST based API's.
+• Created a higher-abstraction middleware service that can be deployed on cloud instances, that implements agents underneath to operate various storage platforms and externally presents platform agnostic REST compatible API's.
+• The API's enable IT administrators to create seamless data movement workflows across platforms without any platform specific knowledge. Presented the vision and prototype as part of Netapp's annual innovation challenge that helped put forth a compelling and demonstrable future roadmap to the executives.
+
+Consistently ranked as the top 5% employees in annual reviews. Recognized with spot awards and innovation awards at various stages.
+
+Research Assistant, Information Sciences Institute | 2009 – 2010
+Research On Semantic Web And Geospatial Systems.
+• Selected to work as a full-time research associate in the Intelligent Systems Division at the premier research institution, after presenting a side project on "domain knowledge recognition through information aggregation".
+• Worked with eminent researchers and made research contributions to improving semantics of information on the web.
+
+EDUCATION
+M.S Computer Science, University of Southern California | 2008 – 2010
+GPA: 3.8. Focus areas in advanced operating systems, and information retrieval/integration on the web.
+Coursework: Operating Systems, Algorithms, Advanced OS, Distributed Computing, Information Integration on the Web, Database design, Web Technologies, Security Systems.
+
+Jawaharlal Nehru Technological University | 2004 – 2008
+Bachelor of Technology, Electronics and Computer Engineering.
+
+SKILLS
+Programming Languages: Proficient in C/C++. Occasional/previous interaction with Java, Python and JavaScript.
+Tools/Frameworks: Gdb, Valgrind, bash, memstat, perfstat, Eclipse, Perforce, Git, FUSE, Node.js.
+Domain Knowledge: Kernel, File Systems, Concurrency and Synchronization, Caching, Asynchronous Data Replication.
+Technologies: Amazon S3, EC2, EBS, Glacier. OpenStack Swift, Cinder, DevStack.
+
+PUBLICATIONS
+• "Automatically Constructing Semantic Web Services from Online Sources", International Semantic Web Conference 2009
